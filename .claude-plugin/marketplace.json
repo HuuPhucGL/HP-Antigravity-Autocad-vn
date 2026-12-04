@@ -1,0 +1,14 @@
+{
+  "name": "hp-antigravity-autocad-vn",
+  "owner": {
+    "name": "HuuPhucGL"
+  },
+  "plugins": [
+    {
+      "name": "hp-antigravity-autocad-vn",
+      "source": "./",
+      "description": "Claude + Antigravity + AutoCAD chạy ngầm",
+      "version": "1.0.0"
+    }
+  ]
+}

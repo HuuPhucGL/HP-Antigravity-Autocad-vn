@@ -1,0 +1,10 @@
+{
+  "name": "hp-antigravity-autocad-vn",
+  "version": "1.0.0",
+  "description": "Phối hợp Claude Code + Antigravity + AutoCAD chạy ngầm: skill + 5 agent chia việc.",
+  "author": {
+    "name": "HuuPhucGL"
+  },
+  "homepage": "https://github.com/HuuPhucGL/HP-Antigravity-Autocad-vn",
+  "license": "MIT"
+}
