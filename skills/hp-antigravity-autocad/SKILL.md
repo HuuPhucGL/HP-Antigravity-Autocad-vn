@@ -46,6 +46,7 @@ Mỗi agent trả báo cáo `KẾT QUẢ / FILE RA / ĐÃ KIỂM / LỖI CÒN / 
 |---|---|
 | `CHUA MO` khi -Kiemtra | Mở Antigravity, đăng nhập, chạy lại |
 | Antigravity đã cập nhật, `agentapi` báo lỗi | Giao diện nội bộ đã đổi: Claude tự viết script, báo người dùng kiểm tra bản mới của repo |
+| Antigravity nhận việc (có `conversationId`) nhưng `-ChoPhut` báo `QUA GIO`, không có file báo cáo | Antigravity thường đang chờ người dùng bấm cho phép ghi file / chạy lệnh trong cửa sổ của nó. Nhờ người dùng xem cửa sổ Antigravity, hoặc bật tự cho phép trong cài đặt Antigravity. Không chờ được thì Claude tự viết (`lisp-viet-nhanh`) |
 | accoreconsole `QUA GIO` | Script chờ nhập liệu (thiếu tham số lệnh) hoặc hộp thoại; kiểm tra `.scr` đủ dòng trả lời, dùng lệnh dạng `-LENH` |
 | "Illegal characters in path" | Chuyển sang thư mục không dấu |
 | Chữ tiếng Việt lỗi trong LISP | Viết dạng `\U+XXXX`, font Unicode (Arial) |
